@@ -1,66 +1,90 @@
 {
-    "updated_at": "25 Dec 2026 - 08:53:43 WIB",
+    "updated_at": "25 Dec 2026 - 15:27:27 WIB",
     "total_signals": 15,
     "signals": [
         {
-            "symbol": "BOME",
+            "symbol": "BNXNEW",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 7.0,
+            "price_idr": 2200.0,
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 190152804,
+            "vol_24h_idr": 14317430,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/bome_idr",
-            "timestamp": "25 Dec 2026 - 08:52:57 WIB"
+            "trade_url": "https://indodax.com/market/bnxnew_idr",
+            "timestamp": "25 Dec 2026 - 15:26:50 WIB"
+        },
+        {
+            "symbol": "CKB",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 23.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 65762793,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/ckb_idr",
+            "timestamp": "25 Dec 2026 - 15:26:52 WIB"
+        },
+        {
+            "symbol": "DODO",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 656.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 39810153,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/dodo_idr",
+            "timestamp": "25 Dec 2026 - 15:26:55 WIB"
+        },
+        {
+            "symbol": "GIGA",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 22.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 14712851,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/giga_idr",
+            "timestamp": "25 Dec 2026 - 15:26:56 WIB"
+        },
+        {
+            "symbol": "GTC",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 1838.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 151639807,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/gtc_idr",
+            "timestamp": "25 Dec 2026 - 15:26:57 WIB"
         },
         {
             "symbol": "HART",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 31.0,
+            "price_idr": 30.0,
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 31198212,
+            "vol_24h_idr": 35564107,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/hart_idr",
-            "timestamp": "25 Dec 2026 - 08:52:58 WIB"
+            "timestamp": "25 Dec 2026 - 15:26:58 WIB"
         },
         {
-            "symbol": "HUMA",
+            "symbol": "HFT",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 97.0,
+            "price_idr": 41.0,
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 13865615,
+            "vol_24h_idr": 12948796,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/huma_idr",
-            "timestamp": "25 Dec 2026 - 08:53:00 WIB"
-        },
-        {
-            "symbol": "INDR",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 1000005.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 94205516,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/indr_idr",
-            "timestamp": "25 Dec 2026 - 08:53:02 WIB"
-        },
-        {
-            "symbol": "KDAG",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 7.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 14494338,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/kdag_idr",
-            "timestamp": "25 Dec 2026 - 08:53:04 WIB"
+            "trade_url": "https://indodax.com/market/hft_idr",
+            "timestamp": "25 Dec 2026 - 15:27:00 WIB"
         },
         {
             "symbol": "MCT",
@@ -69,58 +93,34 @@
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 10186357,
+            "vol_24h_idr": 11014418,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/mct_idr",
-            "timestamp": "25 Dec 2026 - 08:53:06 WIB"
+            "timestamp": "25 Dec 2026 - 15:27:01 WIB"
         },
         {
-            "symbol": "MEME",
-            "narrative": "MEME_AI",
-            "price_idr": 6.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 193863123,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/meme_idr",
-            "timestamp": "25 Dec 2026 - 08:53:07 WIB"
-        },
-        {
-            "symbol": "QNT",
+            "symbol": "METIS",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 2080000.0,
+            "price_idr": 31213.0,
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 189824197,
+            "vol_24h_idr": 10165848,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/qnt_idr",
-            "timestamp": "25 Dec 2026 - 08:53:09 WIB"
+            "trade_url": "https://indodax.com/market/metis_idr",
+            "timestamp": "25 Dec 2026 - 15:27:02 WIB"
         },
         {
-            "symbol": "RVN",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 10.0,
+            "symbol": "RENDER",
+            "narrative": "LAYER1_DEFI",
+            "price_idr": 19349.0,
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 151187825,
+            "vol_24h_idr": 240550499,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/rvn_idr",
-            "timestamp": "25 Dec 2026 - 08:53:12 WIB"
-        },
-        {
-            "symbol": "SUNDOG",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 11.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 15306988,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/sundog_idr",
-            "timestamp": "25 Dec 2026 - 08:53:14 WIB"
+            "trade_url": "https://indodax.com/market/render_idr",
+            "timestamp": "25 Dec 2026 - 15:27:04 WIB"
         },
         {
             "symbol": "TLM",
@@ -129,170 +129,170 @@
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 51287890,
+            "vol_24h_idr": 19607788,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/tlm_idr",
-            "timestamp": "25 Dec 2026 - 08:53:16 WIB"
+            "timestamp": "25 Dec 2026 - 15:27:06 WIB"
         },
         {
-            "symbol": "TRIA",
+            "symbol": "VVV",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 41.997,
+            "price_idr": 600093.0,
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 18259852,
+            "vol_24h_idr": 247147790,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/tria_idr",
-            "timestamp": "25 Dec 2026 - 08:53:18 WIB"
+            "trade_url": "https://indodax.com/market/vvv_idr",
+            "timestamp": "25 Dec 2026 - 15:27:07 WIB"
         },
         {
-            "symbol": "VELO",
+            "symbol": "GID",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 29.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 78468332,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/velo_idr",
-            "timestamp": "25 Dec 2026 - 08:53:21 WIB"
-        },
-        {
-            "symbol": "GLIDR",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 160.08,
+            "price_idr": 2233140.0,
             "gain_from_bottom": 0.1,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 615531508,
+            "vol_24h_idr": 109280851,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/glidr_idr",
-            "timestamp": "25 Dec 2026 - 08:53:22 WIB"
+            "trade_url": "https://indodax.com/market/gid_idr",
+            "timestamp": "25 Dec 2026 - 15:27:09 WIB"
         },
         {
             "symbol": "LYFEL",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 34450.0,
+            "price_idr": 34448.0,
             "gain_from_bottom": 0.1,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 125506828,
+            "vol_24h_idr": 138043306,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/lyfel_idr",
-            "timestamp": "25 Dec 2026 - 08:53:23 WIB"
+            "timestamp": "25 Dec 2026 - 15:27:10 WIB"
+        },
+        {
+            "symbol": "OKUSD",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 18478.0,
+            "gain_from_bottom": 0.1,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 101225469,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/okusd_idr",
+            "timestamp": "25 Dec 2026 - 15:27:11 WIB"
         }
     ],
     "history": [
         {
-            "symbol": "LYFEL",
+            "symbol": "OKUSD",
             "narrative": "ALTCOIN_MICRO",
-            "entry_price": 34450.0,
-            "max_price_seen": 34450.0,
-            "current_price": 34450.0,
+            "entry_price": 18478.0,
+            "max_price_seen": 18478.0,
+            "current_price": 18478.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 08:53:43 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         },
         {
-            "symbol": "GLIDR",
+            "symbol": "GID",
             "narrative": "ALTCOIN_MICRO",
-            "entry_price": 160.08,
-            "max_price_seen": 160.08,
-            "current_price": 160.08,
+            "entry_price": 2233140.0,
+            "max_price_seen": 2233140.0,
+            "current_price": 2233140.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 08:53:43 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         },
         {
-            "symbol": "VELO",
+            "symbol": "VVV",
             "narrative": "ALTCOIN_MICRO",
-            "entry_price": 29.0,
-            "max_price_seen": 29.0,
-            "current_price": 29.0,
+            "entry_price": 600093.0,
+            "max_price_seen": 600093.0,
+            "current_price": 600093.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 08:53:43 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         },
         {
-            "symbol": "TLM",
-            "narrative": "ALTCOIN_MICRO",
-            "entry_price": 13.0,
-            "max_price_seen": 13.0,
-            "current_price": 13.0,
+            "symbol": "RENDER",
+            "narrative": "LAYER1_DEFI",
+            "entry_price": 19349.0,
+            "max_price_seen": 19349.0,
+            "current_price": 19349.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 08:53:43 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         },
         {
-            "symbol": "SUNDOG",
+            "symbol": "METIS",
             "narrative": "ALTCOIN_MICRO",
-            "entry_price": 11.0,
-            "max_price_seen": 11.0,
-            "current_price": 11.0,
+            "entry_price": 31213.0,
+            "max_price_seen": 31213.0,
+            "current_price": 31213.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 08:53:43 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         },
         {
-            "symbol": "MEME",
-            "narrative": "MEME_AI",
-            "entry_price": 6.0,
-            "max_price_seen": 6.0,
-            "current_price": 6.0,
+            "symbol": "HFT",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 41.0,
+            "max_price_seen": 41.0,
+            "current_price": 41.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 08:53:43 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         },
         {
-            "symbol": "MCT",
+            "symbol": "HART",
             "narrative": "ALTCOIN_MICRO",
-            "entry_price": 1.0,
-            "max_price_seen": 1.0,
-            "current_price": 1.0,
+            "entry_price": 30.0,
+            "max_price_seen": 30.0,
+            "current_price": 30.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 08:53:43 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         },
         {
-            "symbol": "HUMA",
+            "symbol": "GTC",
             "narrative": "ALTCOIN_MICRO",
-            "entry_price": 97.0,
-            "max_price_seen": 97.0,
-            "current_price": 97.0,
+            "entry_price": 1838.0,
+            "max_price_seen": 1838.0,
+            "current_price": 1838.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 08:53:43 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         },
         {
-            "symbol": "TRUMP",
+            "symbol": "GIGA",
             "narrative": "ALTCOIN_MICRO",
-            "entry_price": 13809.0,
-            "max_price_seen": 14122.0,
-            "current_price": 14122.0,
-            "peak_gain_pct": 2.3,
-            "current_gain_pct": 2.3,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 04:42:06 WIB"
-        },
-        {
-            "symbol": "TRIA",
-            "narrative": "ALTCOIN_MICRO",
-            "entry_price": 41.997,
-            "max_price_seen": 41.997,
-            "current_price": 41.997,
+            "entry_price": 22.0,
+            "max_price_seen": 22.0,
+            "current_price": 22.0,
             "peak_gain_pct": 0.0,
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
-            "entry_time": "25 Dec 2026 - 04:42:06 WIB"
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
+        },
+        {
+            "symbol": "DODO",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 656.0,
+            "max_price_seen": 656.0,
+            "current_price": 656.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "25 Dec 2026 - 15:27:27 WIB"
         }
     ]
 }
