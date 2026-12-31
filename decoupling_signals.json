@@ -1,19 +1,7 @@
 {
-    "updated_at": "31 Dec 2026 - 05:21:52 WIB",
+    "updated_at": "31 Dec 2026 - 09:52:42 WIB",
     "total_signals": 15,
     "signals": [
-        {
-            "symbol": "ACH",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 41.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 16349697,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/ach_idr",
-            "timestamp": "31 Dec 2026 - 05:21:06 WIB"
-        },
         {
             "symbol": "BOME",
             "narrative": "ALTCOIN_MICRO",
@@ -21,10 +9,34 @@
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 25941113,
+            "vol_24h_idr": 24901153,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/bome_idr",
-            "timestamp": "31 Dec 2026 - 05:21:08 WIB"
+            "timestamp": "31 Dec 2026 - 09:52:05 WIB"
+        },
+        {
+            "symbol": "BR",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 5660.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 80626372,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/br_idr",
+            "timestamp": "31 Dec 2026 - 09:52:06 WIB"
+        },
+        {
+            "symbol": "CATI",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 757.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 24941533,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/cati_idr",
+            "timestamp": "31 Dec 2026 - 09:52:08 WIB"
         },
         {
             "symbol": "CHZ",
@@ -33,22 +45,10 @@
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 42776743,
+            "vol_24h_idr": 38778686,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/chz_idr",
-            "timestamp": "31 Dec 2026 - 05:21:10 WIB"
-        },
-        {
-            "symbol": "CKB",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 20.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 52207776,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/ckb_idr",
-            "timestamp": "31 Dec 2026 - 05:21:13 WIB"
+            "timestamp": "31 Dec 2026 - 09:52:10 WIB"
         },
         {
             "symbol": "GALAGAMES",
@@ -57,58 +57,22 @@
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 80932965,
+            "vol_24h_idr": 80314377,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/galagames_idr",
-            "timestamp": "31 Dec 2026 - 05:21:15 WIB"
-        },
-        {
-            "symbol": "GOAT",
-            "narrative": "MEME_AI",
-            "price_idr": 182.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 13492438,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/goat_idr",
-            "timestamp": "31 Dec 2026 - 05:21:17 WIB"
-        },
-        {
-            "symbol": "ICP",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 25615.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 34185782,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/icp_idr",
-            "timestamp": "31 Dec 2026 - 05:21:19 WIB"
+            "timestamp": "31 Dec 2026 - 09:52:11 WIB"
         },
         {
             "symbol": "INDR",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 1000009.0,
+            "price_idr": 1000010.0,
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 103053466,
+            "vol_24h_idr": 95175429,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/indr_idr",
-            "timestamp": "31 Dec 2026 - 05:21:21 WIB"
-        },
-        {
-            "symbol": "INJ",
-            "narrative": "LAYER1_DEFI",
-            "price_idr": 85175.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 18471094,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/inj_idr",
-            "timestamp": "31 Dec 2026 - 05:21:22 WIB"
+            "timestamp": "31 Dec 2026 - 09:52:13 WIB"
         },
         {
             "symbol": "IOST",
@@ -120,31 +84,7 @@
             "vol_24h_idr": 17427060,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/iost_idr",
-            "timestamp": "31 Dec 2026 - 05:21:24 WIB"
-        },
-        {
-            "symbol": "KTA",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 451.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 10553792,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/kta_idr",
-            "timestamp": "31 Dec 2026 - 05:21:27 WIB"
-        },
-        {
-            "symbol": "LISTA",
-            "narrative": "ALTCOIN_MICRO",
-            "price_idr": 1428.0,
-            "gain_from_bottom": 0.0,
-            "recent_buy_idr": 0,
-            "top_5_sell_idr": 0,
-            "vol_24h_idr": 91786717,
-            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/lista_idr",
-            "timestamp": "31 Dec 2026 - 05:21:29 WIB"
+            "timestamp": "31 Dec 2026 - 09:52:15 WIB"
         },
         {
             "symbol": "MEME",
@@ -153,10 +93,22 @@
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 15709084,
+            "vol_24h_idr": 13729958,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/meme_idr",
-            "timestamp": "31 Dec 2026 - 05:21:31 WIB"
+            "timestamp": "31 Dec 2026 - 09:52:16 WIB"
+        },
+        {
+            "symbol": "MPRO",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 1.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 14389583,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/mpro_idr",
+            "timestamp": "31 Dec 2026 - 09:52:17 WIB"
         },
         {
             "symbol": "OKUSD",
@@ -165,33 +117,169 @@
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 101037511,
+            "vol_24h_idr": 100966540,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
             "trade_url": "https://indodax.com/market/okusd_idr",
-            "timestamp": "31 Dec 2026 - 05:21:32 WIB"
+            "timestamp": "31 Dec 2026 - 09:52:19 WIB"
         },
         {
-            "symbol": "ONT",
+            "symbol": "RSR",
             "narrative": "ALTCOIN_MICRO",
-            "price_idr": 640.0,
+            "price_idr": 17.0,
             "gain_from_bottom": 0.0,
             "recent_buy_idr": 0,
             "top_5_sell_idr": 0,
-            "vol_24h_idr": 19419793,
+            "vol_24h_idr": 14771081,
             "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
-            "trade_url": "https://indodax.com/market/ont_idr",
-            "timestamp": "31 Dec 2026 - 05:21:34 WIB"
+            "trade_url": "https://indodax.com/market/rsr_idr",
+            "timestamp": "31 Dec 2026 - 09:52:21 WIB"
+        },
+        {
+            "symbol": "SFI",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 875029.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 18826193,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/sfi_idr",
+            "timestamp": "31 Dec 2026 - 09:52:22 WIB"
+        },
+        {
+            "symbol": "SSV",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 27001.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 17069876,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/ssv_idr",
+            "timestamp": "31 Dec 2026 - 09:52:23 WIB"
+        },
+        {
+            "symbol": "TMG",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 3.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 882260885,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/tmg_idr",
+            "timestamp": "31 Dec 2026 - 09:52:25 WIB"
+        },
+        {
+            "symbol": "XR",
+            "narrative": "ALTCOIN_MICRO",
+            "price_idr": 21.0,
+            "gain_from_bottom": 0.0,
+            "recent_buy_idr": 0,
+            "top_5_sell_idr": 0,
+            "vol_24h_idr": 46731343,
+            "status_tag": "\ud83d\udd25 ULTRA THIN WALL",
+            "trade_url": "https://indodax.com/market/xr_idr",
+            "timestamp": "31 Dec 2026 - 09:52:27 WIB"
         }
     ],
     "history": [
         {
+            "symbol": "XR",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 21.0,
+            "max_price_seen": 21.0,
+            "current_price": 21.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "31 Dec 2026 - 09:52:42 WIB"
+        },
+        {
+            "symbol": "TMG",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 3.0,
+            "max_price_seen": 3.0,
+            "current_price": 3.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "31 Dec 2026 - 09:52:42 WIB"
+        },
+        {
+            "symbol": "SSV",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 27001.0,
+            "max_price_seen": 27001.0,
+            "current_price": 27001.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "31 Dec 2026 - 09:52:42 WIB"
+        },
+        {
+            "symbol": "SFI",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 875029.0,
+            "max_price_seen": 875029.0,
+            "current_price": 875029.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "31 Dec 2026 - 09:52:42 WIB"
+        },
+        {
+            "symbol": "RSR",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 17.0,
+            "max_price_seen": 17.0,
+            "current_price": 17.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "31 Dec 2026 - 09:52:42 WIB"
+        },
+        {
+            "symbol": "MPRO",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 1.0,
+            "max_price_seen": 1.0,
+            "current_price": 1.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "31 Dec 2026 - 09:52:42 WIB"
+        },
+        {
+            "symbol": "INDR",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 1000010.0,
+            "max_price_seen": 1000010.0,
+            "current_price": 1000010.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "31 Dec 2026 - 09:52:42 WIB"
+        },
+        {
+            "symbol": "CATI",
+            "narrative": "ALTCOIN_MICRO",
+            "entry_price": 757.0,
+            "max_price_seen": 757.0,
+            "current_price": 757.0,
+            "peak_gain_pct": 0.0,
+            "current_gain_pct": 0.0,
+            "status": "\u23f3 MONITORING",
+            "entry_time": "31 Dec 2026 - 09:52:42 WIB"
+        },
+        {
             "symbol": "ONT",
             "narrative": "ALTCOIN_MICRO",
             "entry_price": 640.0,
-            "max_price_seen": 640.0,
-            "current_price": 640.0,
-            "peak_gain_pct": 0.0,
-            "current_gain_pct": 0.0,
+            "max_price_seen": 678.0,
+            "current_price": 678.0,
+            "peak_gain_pct": 5.9,
+            "current_gain_pct": 5.9,
             "status": "\u23f3 MONITORING",
             "entry_time": "31 Dec 2026 - 05:21:52 WIB"
         },
@@ -205,94 +293,6 @@
             "current_gain_pct": 0.0,
             "status": "\u23f3 MONITORING",
             "entry_time": "31 Dec 2026 - 05:21:52 WIB"
-        },
-        {
-            "symbol": "INJ",
-            "narrative": "LAYER1_DEFI",
-            "entry_price": 85175.0,
-            "max_price_seen": 85175.0,
-            "current_price": 85175.0,
-            "peak_gain_pct": 0.0,
-            "current_gain_pct": 0.0,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "31 Dec 2026 - 05:21:52 WIB"
-        },
-        {
-            "symbol": "ICP",
-            "narrative": "ALTCOIN_MICRO",
-            "entry_price": 25615.0,
-            "max_price_seen": 25615.0,
-            "current_price": 25615.0,
-            "peak_gain_pct": 0.0,
-            "current_gain_pct": 0.0,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "31 Dec 2026 - 05:21:52 WIB"
-        },
-        {
-            "symbol": "GALAGAMES",
-            "narrative": "ALTCOIN_MICRO",
-            "entry_price": 20.0,
-            "max_price_seen": 20.0,
-            "current_price": 20.0,
-            "peak_gain_pct": 0.0,
-            "current_gain_pct": 0.0,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "31 Dec 2026 - 05:21:52 WIB"
-        },
-        {
-            "symbol": "CHZ",
-            "narrative": "ALTCOIN_MICRO",
-            "entry_price": 116.0,
-            "max_price_seen": 116.0,
-            "current_price": 116.0,
-            "peak_gain_pct": 0.0,
-            "current_gain_pct": 0.0,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "31 Dec 2026 - 05:21:52 WIB"
-        },
-        {
-            "symbol": "BOME",
-            "narrative": "ALTCOIN_MICRO",
-            "entry_price": 8.0,
-            "max_price_seen": 8.0,
-            "current_price": 8.0,
-            "peak_gain_pct": 0.0,
-            "current_gain_pct": 0.0,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "31 Dec 2026 - 05:21:52 WIB"
-        },
-        {
-            "symbol": "MEME",
-            "narrative": "MEME_AI",
-            "entry_price": 7.0,
-            "max_price_seen": 7.0,
-            "current_price": 7.0,
-            "peak_gain_pct": 0.0,
-            "current_gain_pct": 0.0,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "31 Dec 2026 - 01:39:17 WIB"
-        },
-        {
-            "symbol": "LUNA",
-            "narrative": "ALTCOIN_MICRO",
-            "entry_price": 492.0,
-            "max_price_seen": 498.0,
-            "current_price": 498.0,
-            "peak_gain_pct": 1.2,
-            "current_gain_pct": 1.2,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "31 Dec 2026 - 01:39:17 WIB"
-        },
-        {
-            "symbol": "IOTA",
-            "narrative": "ALTCOIN_MICRO",
-            "entry_price": 417.0,
-            "max_price_seen": 420.0,
-            "current_price": 420.0,
-            "peak_gain_pct": 0.7,
-            "current_gain_pct": 0.7,
-            "status": "\u23f3 MONITORING",
-            "entry_time": "31 Dec 2026 - 01:39:17 WIB"
         }
     ]
 }
